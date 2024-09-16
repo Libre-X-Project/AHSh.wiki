@@ -58,7 +58,8 @@ int (*builtin_func[]) (char **) = {
   &sh_crdir,
   &sh_crfile,
   &sh_changethiscommandname
-};```
+};
+```
 
 Save the file and close it.
 
