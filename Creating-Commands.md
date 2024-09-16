@@ -44,7 +44,8 @@ int (*builtin_func[]) (char **) = {
   &sh_ver,
   &sh_crdir,
   &sh_crfile
-};```
+};
+```
 
 You can register your command by doing:
 
