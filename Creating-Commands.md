@@ -93,7 +93,7 @@ char *builtin_str[] = {
   "exit", //3
   "ver", //4
  "crdir", //5
- "crfile" // 6
+ "crfile", // 6
  "commandname" //7, if your command is the 7th command in the functions in main.c, it should be the 7th string here
 };
 ```
