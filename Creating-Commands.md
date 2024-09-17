@@ -63,6 +63,41 @@ int (*builtin_func[]) (char **) = {
 
 Save the file and close it.
 
+Next, open "str.h", which is located in the "commands" directory (I know, it's confusing that the commands directory doesn't hold the commands)
+
+You should find this code:
+
+```c
+#ifndef STR_H
+#define STR_H
+/*
+  List of builtin commands, followed by their corresponding functions.
+*/
+char *builtin_str[] = {
+  "echo",
+  "help",
+  "exit",
+  "ver",
+  "crdir",
+  "crfile"
+};
+#endif
+```
+
+Just like in "main.c", add your command, but this time, it's the name. e.g. "echo". Make sure it lines up with the functions in "main.c" like this:
+
+```c
+char *builtin_str[] = {
+  "echo", //1
+  "help", //2
+  "exit", //3
+  "ver", //4
+ "crdir", //5
+ "crfile" // 6
+ "commandname" //7, if your command is the 7th command in the functions in main.c, it should be the 7th string here
+};
+```
+
 ## Actually using the command
 
 Build the commands and compile the code, you can find how to do that [here](https://github.com/vrified-stupd/AHSh/wiki/Installation#step-3).
